@@ -13,7 +13,7 @@
 - 优化servlet的相关信息
 - 新增filter的相关信息
 
-## 1.0.31.02
+## 1.0.31.03
 
 ### Bug fix 
 - 修复连接数据库的相关信息
@@ -23,3 +23,12 @@
 - 新增stat 的相关信息
 - 优化文档
 
+
+## 1.0.31.04
+
+### Bug fix 
+- 只要stat已经enable之后会自动初始化filter.
+- 按类型拦截配置时候需要配置proxyTargetClass,否则cglib代理的bean如果被stat扫描之后会启动报错
+### upgrade
+- 新增BeanId拦截配置
+- 二者配置可同时配置
