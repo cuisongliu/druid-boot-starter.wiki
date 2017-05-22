@@ -38,3 +38,6 @@
 ## fix
 - 修正aop-type 在yml中list展示的局限性
 - 删除maxOpenPreparedStatements属性
+- 设置resetEnable为boolean值
+- 修改stat的依赖结构和验证规则
+- 设置aopTypes为枚举类型限制类型
