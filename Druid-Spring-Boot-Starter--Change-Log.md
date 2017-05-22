@@ -41,3 +41,4 @@
 - 设置resetEnable为boolean值
 - 修改stat的依赖结构和验证规则
 - 设置aopTypes为枚举类型限制类型
+- 新增pointcut类型则为多个表达式拦截
