@@ -37,3 +37,4 @@
 
 ## fix
 - 修正aop-type 在yml中list展示的局限性
+- 删除maxOpenPreparedStatements属性
